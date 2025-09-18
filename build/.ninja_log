@@ -1,0 +1,7 @@
+# ninja log v7
+17	248	1757657069639793565	CMakeFiles/sfml_starter.dir/src/main.cpp.o	5ebfba3a73003f5f
+18	1982	1757657069640573702	CMakeFiles/sfml_starter.dir/src/Snake.cpp.o	ce2c90aabcecf5bd
+16	1983	1758119287654891585	CMakeFiles/sfml_starter.dir/src/Game01.cpp.o	2ee86d8b30d2ff9
+1983	2150	1758119289621787212	bin/sfml_starter	ec468cf4a4503329
+14	2407	1758119483455333929	CMakeFiles/sfml_starter.dir/src/Game01.cpp.o	2ee86d8b30d2ff9
+2408	2569	1758119485849029356	bin/sfml_starter	ec468cf4a4503329

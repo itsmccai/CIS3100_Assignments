@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run SFML (Release)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/bin/sfml_starter",
+      "cwd": "${workspaceFolder}/build/bin", // ← 改这里
+      "MIMode": "lldb",
+      "externalConsole": false,
+      "preLaunchTask": "CMake Build",
+      "logging": { "moduleLoad": false } // 可选：不打印一堆 Loaded ...
+    },
+    {
+      "name": "Debug SFML (Debug build)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build-debug/bin/sfml_starter",
+      "cwd": "${workspaceFolder}/build-debug/bin", // ← 改这里
+      "MIMode": "lldb",
+      "externalConsole": false,
+      "preLaunchTask": "CMake Build (Debug)",
+      "stopAtEntry": false,
+      "logging": { "moduleLoad": false }
+    }
+  ]
+}
